@@ -25,9 +25,9 @@ This file is maintained by Claude. Updates are typically triggered by the
 * Current State
 
 As of 2026-10-20: =ai-templates= is no longer a templates tree here. It is a link to
-=/bisos/git/bxRepos/bxexamples/aiActivityTemplates=, the one BISOS base, assembled by
-=aiActivityAssemble.cs= from =bxexamples/aiTemplates-workFlow= and =bxexamples/aiTemplates-DE=
-(=bisos.aiActivity= WorkPlan 18.10). =/bisos/apps/defaults/ai-templates= therefore reaches that base.
+=/bisos/git/bxRepos/bxObjects/aiActivityTemplates=, the one BISOS base, assembled by
+=aiActivityAssemble.cs= from =bxObjects/aiTemplates-workFlow= and =bxObjects/aiTemplates-DE=
+(=bisos.aiActivity= WorkPlan 18.10; in =bxexamples/= until 2026-11-01). =/bisos/apps/defaults/ai-templates= therefore reaches that base.
 
 The old tree is =ai-templates.k1/= (gitignored, local only). Its own plan and status (WorkPlan Stages
 2--4) moved to =aiTemplates-workFlow='s =AI-WorkPlan.org= / =AI-DevStatus.org= (its Stage 5). Its
