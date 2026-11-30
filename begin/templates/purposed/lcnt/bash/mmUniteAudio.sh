@@ -1,6 +1,11 @@
 #!/bin/bash
 
-IimBriefDescription="mmUniteAudio.sh based on seedAudioPresProc.sh"
+IimBriefDescription="OBSOLETE: mmUniteAudio.sh based on seedAudioPresProc.sh -- replaced by audio/audioProc.spcs"
+
+# OBSOLETE (2026-11-30, aiActivity_EmacsConf26 AI-WorkPlan.org 4.3): ./audio/audioProc.spcs (bisos.lcnt,
+# lcntAudio-seed.cs -i audioPlant <docDir>) replaces this file. Frames from ../disposition.gened, recordings
+# as rec-<label>.mp3 (no .wav), tts for the rest, run by lcntProc.sh -i beamerDerivedFullBuild.
+# A document of this model moves over once with:  ./audioProc.spcs -i recImport
 
 ORIGIN="
 * Part of [[http://www.by-star.net][ByStar]] -- Best Used With [[http://www.by-star.net/PLPC/180004][Blee]] or [[http://www.gnu.org/software/emacs/][Emacs]]
@@ -72,6 +77,9 @@ _CommentEnd_
 function examplesHookPost {
     cat  << _EOF_
 $( examplesSeperatorTopLabel "EXTENSION EXAMPLES" )
+$( examplesSeperatorSection "OBSOLETE: replaced by ./audioProc.spcs (bisos.lcnt)" )
+lcntAudio-seed.cs -i audioPlant ..     # plants ./audioProc.spcs here
+./audioProc.spcs -i recImport           # once: real <label>.wav into rec-<label>.mp3
 ${G_myName} ${extraInfo} -i describeUsage | emlVisit
 ${G_myName} ${extraInfo} -i frameNamesPrepare
 ${G_myName} ${extraInfo} -i frameRecordCmnd

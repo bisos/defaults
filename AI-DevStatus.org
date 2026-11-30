@@ -34,6 +34,10 @@ The old tree is =ai-templates.k1/= (gitignored, local only). Its own plan and st
 history stays in this repo's git, under =ai-templates/=. Delete =ai-templates.k1/= when satisfied;
 check its =README.org= first (it differs from the bxexamples base's).
 
+- 2026-11-30 (from a bisos-pip/b session): =begin/templates/purposed/lcnt/bash/mmUniteAudio.sh=
+  is marked obsolete; bisos.lcnt's =audio/audioProc.spcs= replaces it (bisos-pip/lcnt AI-WorkPlan 4.16;
+  decided in the EmacsConf26 LCNT document's AI-WorkPlan 4.3).
+
 * Architecture
   This repo's other contents: not yet described here.
 
