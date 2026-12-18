@@ -24,6 +24,10 @@ This file is maintained by Claude. Updates are typically triggered by the
 
 * Current State
 
+Pointer (2026-12-17): =web/revealJs/bxDblock/revealJsTail.html= loads the RevealAudioSpanSlides plugin
+(=node_modules/reveal.js-audio-span-slides=) when it is installed. Recorded in bisos-pip/lcnt
+AI-WorkPlan.org 7.4.
+
 As of 2026-10-20: =ai-templates= is no longer a templates tree here. It is a link to
 =/bisos/git/bxRepos/bxObjects/aiActivityTemplates=, the one BISOS base, assembled by
 =aiActivityAssemble.cs= from =bxObjects/aiTemplates-workFlow= and =bxObjects/aiTemplates-DE=

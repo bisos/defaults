@@ -10,6 +10,9 @@
 
         <script src="node_modules/reveal.js-plugins/audio-slideshow/plugin.js"></script>
 
+        <!-- A sound track across a span of slides (data-audio-span*); bisos.lcnt's revealJs-sbom.pcs installs it -->
+        <script src="node_modules/reveal.js-audio-span-slides/plugin.js"></script>
+
         <script src="node_modules/reveal.js-plugins/customcontrols/plugin.js"></script>
 
         <script>
@@ -75,7 +78,9 @@
             },
         
             plugins: [ RevealZoom, RevealNotes, RevealSearch, RevealMarkdown, RevealHighlight, 
-                       RevealMenu, RevealCustomControls, RevealAudioSlideshow ],
+                       RevealMenu, RevealCustomControls, RevealAudioSlideshow,
+                       // only where it is installed: a deck without it still works
+                       ...(window.RevealAudioSpanSlides ? [ RevealAudioSpanSlides ] : []) ],
           });
         </script>
 
